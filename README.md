@@ -1,73 +1,106 @@
-# Welcome to your Lovable project
+# SAR Image Colorization and Insights
 
-## Project info
+## Project Overview
 
-**URL**: https://lovable.dev/projects/4b1de2b1-416b-42ea-82a6-144fc3ae514b
+This project focuses on processing and colorizing Synthetic Aperture Radar (SAR) images using deep learning models such as CNNs and GANs.
+The goal is to enhance grayscale radar images, making them easier to interpret and analyze for applications such as terrain mapping, disaster management, and environmental monitoring.
 
-## How can I edit this code?
 
-There are several ways of editing your application.
+## Getting Started
 
-**Use Lovable**
+### 1. Clone the Repository
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/4b1de2b1-416b-42ea-82a6-144fc3ae514b) and start prompting.
+```bash
+git clone <YOUR_GIT_REPOSITORY_URL>
+```
 
-Changes made via Lovable will be committed automatically to this repo.
+### 2. Navigate to the Project Directory
 
-**Use your preferred IDE**
+```bash
+cd sar-image-colorization
+```
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### 3. Install Dependencies
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Make sure you have Node.js, npm, and Python (for model scripts) installed.
 
-Follow these steps:
+```bash
+npm install
+pip install -r requirements.txt
+```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### 4. Run the Development Server
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+This starts a local server and opens the app in your default browser for live preview.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+## Tech Stack
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+This project is built using:
 
-## What technologies are used for this project?
+* **Vite** – for fast front-end development
+* **React + TypeScript** – for dynamic, type-safe UI
+* **Tailwind CSS** – for responsive styling
+* **shadcn/ui** – for consistent design components
+* **Python (TensorFlow / PyTorch)** – for image processing and deep learning
+* **Matplotlib, NumPy, Pandas** – for data visualization and analytics
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## Features
 
-## How can I deploy this project?
+* Upload and visualize SAR images
+* Apply deep learning models for colorization
+* Compare original and colorized images
+* Generate analytical insights and visualizations
+* Export processed images and insights reports
 
-Simply open [Lovable](https://lovable.dev/projects/4b1de2b1-416b-42ea-82a6-144fc3ae514b) and click on Share -> Publish.
+---
 
-## Can I connect a custom domain to my Lovable project?
+## Folder Structure
 
-Yes, you can!
+```
+sar-image-colorization/
+├── src/
+│   ├── components/        # React components
+│   ├── pages/             # UI pages
+│   ├── assets/            # Images and styles
+│   └── utils/             # Helper functions
+├── models/                # Deep learning models (GAN/CNN)
+├── notebooks/             # Jupyter notebooks for training
+├── public/                # Static files
+└── package.json           # Dependencies
+```
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+---
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+## Deployment
+
+You can deploy this project using platforms like **Vercel**, **Netlify**, or **GitHub Pages**.
+
+### Example: Deploying with Vercel
+
+```bash
+npm run build
+vercel deploy
+```
+
+After deployment, the project will be accessible via a public URL.
+
+---
+
+## Custom Domain
+
+To connect a custom domain:
+
+1. Go to your deployment platform settings.
+2. Navigate to **Domains**.
+3. Add your domain name (for example: `www.sarinsights.ai`).
+4. Update DNS records as instructed.
+
+---
